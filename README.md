@@ -1,10 +1,3 @@
-Контрбуторы и расшифровка
-
--RsDig	Василий Крамарев
-
--pynzarvl-eng	Пынзарь Владислав
-
--mishailmaiorov	Майоров Михаил
 
 <div align="center">
 
